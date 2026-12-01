@@ -5,6 +5,6 @@
     "license": "MIT",
     "require": {
         "php": "^8.1",
-        "bandwidth/sdk": "14.0.1"
+        "bandwidth/sdk": "15.1.1"
     }
 }
